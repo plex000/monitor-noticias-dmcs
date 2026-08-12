@@ -1,0 +1,7 @@
+*.jsonl
+*.parquet
+*.log
+pid_scrapper.txt
+estado.json
+urls_intentadas.txt
+__pycache__/
